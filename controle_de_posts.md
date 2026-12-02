@@ -14,9 +14,11 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 | Ep6 Moisés e o mar Vermelho (Parte 6) | Programado 02/12 20:30 | Programado 02/12 19:45 | Programado 02/12 21:00 |
 | Reel 16 Ansiedade (Filipenses 4:6-7) | Programado 03/12 12:15 | Programado 03/12 12:15 | Programado 03/12 12:45 (capa aplicada) |
 | Ep7 Josué e os muros de Jericó (Parte 7) | Programado 03/12 20:30 | Programado 03/12 19:45 | Programado 03/12 21:00 (capa aplicada) |
+| Reel 17 Terminou João? (Marcos, Atos, Romanos) | Programado 04/12 12:15 | Programado 04/12 12:15 | Programado 04/12 12:45 (capa aplicada) |
 
 ## Pendente
-- Parte 8 e Reels de sexta: aguardando narração.
+- Parte 8 (episódio de sexta à noite): aguardando narração.
+- Reel "Como terminar a Bíblia rápido e entender": texto ainda não escrito.
 - Capa do Instagram dos agendados: escolher no app.
 - TikTok de Ep3, Reel 13 e Reel 12: não programado.
 
