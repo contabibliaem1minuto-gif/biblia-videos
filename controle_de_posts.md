@@ -1,6 +1,6 @@
 # Controle de posts — Bíblia em 1 Minuto
 
-Atualizado em 01/12/2026. Horários de Brasília (UTC-3).
+Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 
 | Vídeo | Instagram | TikTok | YouTube |
 |---|---|---|---|
@@ -12,13 +12,21 @@ Atualizado em 01/12/2026. Horários de Brasília (UTC-3).
 | Ep5 Jonas (Parte 5) | Programado 01/12 20:30 | Programado 01/12 19:45 | Programado 01/12 21:00 |
 | Reel 15 Frases parte 2 | Programado 02/12 12:15 | Programado 02/12 12:15 | Programado 02/12 12:45 |
 | Ep6 Moisés e o mar Vermelho (Parte 6) | Programado 02/12 20:30 | Programado 02/12 19:45 | Programado 02/12 21:00 |
+| Reel 16 Ansiedade (Filipenses 4:6-7) | Programado 03/12 12:15 | Programado 03/12 12:15 | Programado 03/12 12:45 (capa aplicada) |
+| Ep7 Josué e os muros de Jericó (Parte 7) | Programado 03/12 20:30 | Programado 03/12 19:45 | Programado 03/12 21:00 (capa aplicada) |
 
 ## Pendente
-- Capas do YouTube: Reel 14, Ep5, Reel 15, Ep6 (falta subir no Drive).
-- Ep7 Josué e os muros de Jericó e Reel de quinta: aguardando narração.
+- Parte 8 e Reels de sexta: aguardando narração.
+- Capa do Instagram dos agendados: escolher no app.
 - TikTok de Ep3, Reel 13 e Reel 12: não programado.
 
 ## Fluxo
 1. Vídeo e capa vão para a pasta do Drive.
 2. Instagram e TikTok: programados pelo vidIQ (sem custo para postar).
 3. YouTube: enviado do Drive pela conexão do YouTube, com horário de publicação.
+
+## Observações 02/12
+- YouTube: 139 inscritos, 19 vídeos, 21.841 views. Melhores: orar (2.421), céu (1.881), erros de contexto (1.777).
+- Episódios rendem menos que os Reels de lista/mito: manter gancho de pergunta nos 3 primeiros segundos.
+- vidIQ gratuito: 3 uploads de YouTube por dia.
+- Repositório mantido privado (público só durante a importação).
