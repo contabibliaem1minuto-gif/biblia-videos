@@ -32,3 +32,9 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Episódios rendem menos que os Reels de lista/mito: manter gancho de pergunta nos 3 primeiros segundos.
 - vidIQ gratuito: 3 uploads de YouTube por dia.
 - Repositório mantido privado (público só durante a importação).
+
+## Dez/2026 (atualização 08/12)
+- Ep8 Rute (Parte 8) e Reel18: publicados 05/12.
+- Reel19 "3 frases que não são da Bíblia – Parte 3": agendado 08/12 20:00 (YT/IG/TikTok).
+- Ep9 Samuel (Parte 9): agendado 09/12 08:00 (YT/IG/TikTok).
+- Próximo: Parte 10 (precisa de áudio) + novo Reel.
