@@ -38,3 +38,8 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Reel19 "3 frases que não são da Bíblia – Parte 3": agendado 08/12 20:00 (YT/IG/TikTok).
 - Ep9 Samuel (Parte 9): agendado 09/12 08:00 (YT/IG/TikTok).
 - Próximo: Parte 10 (precisa de áudio) + novo Reel.
+
+## 10/12 (atualização)
+- Ep9, Reel20, Ep10 publicados (v1). Reel21 (10/12 12:15) e Ep11 Noé (10/12 20:00) trocados para v2 (movimento humano do Zé).
+- Ep12 Elias (Parte 12) e Reel22 Solidão (Sl 27:10, Js 1:9, Mt 28:20): agendados 11/12 (Reel 12:15, Ep 20:00).
+- Temas já usados (não repetir): Davi e Golias, Davi vira rei, Daniel, José do Egito, Jonas, Moisés, Josué, Rute, Samuel, Ester, Noé, Elias. Reels: Natal, orar, tentação, frases 1-3, ansiedade, medo, terminar a Bíblia, cansado, perdão, solidão.
