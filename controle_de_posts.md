@@ -47,3 +47,5 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - 11/12: Ep13 Gideão (Parte 13) pronto, 76 s. Postar 12/12 20:00 BRT. Reel 23 (espera) aguardando áudio do Davi.
 
 - 12/12: Reel23 Espera pronto, 42 s. Postar 12/12 12:15 BRT.
+- Reel 24 "Falhou de novo" — agendado 13/12 12:15 BRT
+- Reel 25 "Dormir em paz" — agendado 15/12 12:15 BRT
