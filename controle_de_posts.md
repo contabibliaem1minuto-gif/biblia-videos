@@ -45,3 +45,5 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Temas já usados (não repetir): Davi e Golias, Davi vira rei, Daniel, José do Egito, Jonas, Moisés, Josué, Rute, Samuel, Ester, Noé, Elias. Reels: Natal, orar, tentação, frases 1-3, ansiedade, medo, terminar a Bíblia, cansado, perdão, solidão.
 
 - 11/12: Ep13 Gideão (Parte 13) pronto, 76 s. Postar 12/12 20:00 BRT. Reel 23 (espera) aguardando áudio do Davi.
+
+- 12/12: Reel23 Espera pronto, 42 s. Postar 12/12 12:15 BRT.
