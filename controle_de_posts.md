@@ -51,3 +51,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Reel 25 "Dormir em paz" — agendado 15/12 12:15 BRT
 - Ep14 Abraão (Parte 14) — agendado 13/12 20:00 BRT
 - Ep15 Salomão (Parte 15) — 14/12 20:00 BRT
+- Ep16 Jó, Ep17 Jacó, Reel26 Gratidão, Reel27 Família — prontos (datas a definir)
