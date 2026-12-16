@@ -52,3 +52,7 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Ep14 Abraão (Parte 14) — agendado 13/12 20:00 BRT
 - Ep15 Salomão (Parte 15) — 14/12 20:00 BRT
 - Ep16 Jó, Ep17 Jacó, Reel26 Gratidão, Reel27 Família — prontos (datas a definir)
+- Reel 28 (direção, Pv 3:5-6 / Sl 32:8 / Sl 119:105) — 17/12 12:15 BRT
+- Ep18 Neemias Parte 18 — 17/12 20:00 BRT
+- Reel 29 (raiva, Ef 4:26 / Pv 15:1 / Tg 1:19) — 18/12 12:15 BRT
+- Ep19 Maria Parte 19 — 18/12 20:00 BRT
