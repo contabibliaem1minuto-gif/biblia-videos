@@ -57,3 +57,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Reel 29 (raiva, Ef 4:26 / Pv 15:1 / Tg 1:19) — 18/12 12:15 BRT
 - Ep19 Maria Parte 19 — 18/12 20:00 BRT
 - Ep20 O filho pródigo (vídeo longo 3:11) — YouTube 16:9 17/12; TikTok vertical
+- Ep21 Natal história completa (5:41) — YouTube 16:9 22/12 20:00 BRT; TikTok vertical
