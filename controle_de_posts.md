@@ -58,3 +58,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Ep19 Maria Parte 19 — 18/12 20:00 BRT
 - Ep20 O filho pródigo (vídeo longo 3:11) — YouTube 16:9 17/12; TikTok vertical
 - Ep21 Natal história completa (5:41) — YouTube 16:9 22/12 20:00 BRT; TikTok vertical
+- Ep21 Natal (long, 16:9 nativo, estilo pintado, sincronizado pelo alinhamento por ASR) -> videos/Ep21_Natal_Longo_16x9_v2.mp4 (substitui v1 fora de sincronia)
