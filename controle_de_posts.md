@@ -60,3 +60,7 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Ep21 Natal história completa (5:41) — YouTube 16:9 22/12 20:00 BRT; TikTok vertical
 - Ep21 Natal (long, 16:9 nativo, estilo pintado, sincronizado pelo alinhamento por ASR) -> videos/Ep21_Natal_Longo_16x9_v2.mp4 (substitui v1 fora de sincronia)
 - Short Natal (manjedoura, 22,6 s, chamada para o programa completo) -> videos/Short_Natal_Manjedoura.mp4 (agendado 22/12 12:15 BRT em YouTube K_to2WN3LoY, Instagram e TikTok)
+- Reel 30 (provisão, Sl 23:1 / Mt 6:26 / Fp 4:19) -> videos/Reel30_Provisao.mp4 — 21/12 12:15 BRT
+- Reel 31 (tristeza, Sl 34:18 / Sl 147:3 / Mt 5:4) -> videos/Reel31_Tristeza.mp4 — 21/12 20:00 BRT
+- Reel 32 (futuro, Jr 29:11 / Sl 37:5 / Mt 6:34) -> videos/Reel32_Futuro.mp4 — 23/12 12:15 BRT
+- Pendentes: Reel 33 (saúde) e Parte 20 (Paulo e Silas) aguardando áudio do Davi
