@@ -59,4 +59,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Ep20 O filho pródigo (vídeo longo 3:11) — YouTube 16:9 17/12; TikTok vertical
 - Ep21 Natal história completa (5:41) — YouTube 16:9 22/12 20:00 BRT; TikTok vertical
 - Ep21 Natal (long, 16:9 nativo, estilo pintado, sincronizado pelo alinhamento por ASR) -> videos/Ep21_Natal_Longo_16x9_v2.mp4 (substitui v1 fora de sincronia)
-- Short Natal (manjedoura, 22,6 s, chamada para o programa completo) -> videos/Short_Natal_Manjedoura.mp4 (ainda nao agendado)
+- Short Natal (manjedoura, 22,6 s, chamada para o programa completo) -> videos/Short_Natal_Manjedoura.mp4 (agendado 22/12 12:15 BRT em YouTube K_to2WN3LoY, Instagram e TikTok)
