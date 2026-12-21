@@ -64,3 +64,6 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Reel 31 (tristeza, Sl 34:18 / Sl 147:3 / Mt 5:4) -> videos/Reel31_Tristeza.mp4 — 21/12 20:00 BRT
 - Reel 32 (futuro, Jr 29:11 / Sl 37:5 / Mt 6:34) -> videos/Reel32_Futuro.mp4 — 23/12 12:15 BRT
 - Pendentes: Reel 33 (saúde) e Parte 20 (Paulo e Silas) aguardando áudio do Davi
+- Reel 34 (culpa, 1Jo 1:9 / Sl 103:12 / Rm 8:1) -> videos/Reel34_Culpa.mp4 — 23/12 20:00 BRT
+- Reel 35 (desânimo, Sl 42:11 / Gl 6:9 / Rm 15:13) -> videos/Reel35_Desanimo.mp4 — 24/12 12:15 BRT
+- Textos conferidos na ARC online. Pendentes de áudio: Reel 33 saúde, Reel 36 trabalho, Parte 20 Paulo e Silas, Parte 21 Pedro na prisão
