@@ -67,3 +67,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Reel 34 (culpa, 1Jo 1:9 / Sl 103:12 / Rm 8:1) -> videos/Reel34_Culpa.mp4 — 23/12 20:00 BRT
 - Reel 35 (desânimo, Sl 42:11 / Gl 6:9 / Rm 15:13) -> videos/Reel35_Desanimo.mp4 — 24/12 12:15 BRT
 - Textos conferidos na ARC online. Pendentes de áudio: Reel 33 saúde, Reel 36 trabalho, Parte 20 Paulo e Silas, Parte 21 Pedro na prisão
+- Parte 20 (Paulo e Silas, At 16:22-34) -> videos/Ep20_Paulo_Silas.mp4 — 24/12 20:00 BRT (próxima: Parte 21 Pedro na prisão, 25/12 20:00 quando vier o áudio)
