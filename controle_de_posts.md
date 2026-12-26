@@ -75,3 +75,6 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Longo 01 Salmo 91 explicado (16:9, 4:12) -> videos/Longo01_Salmo91_Explicado.mp4 — alvo 27/12 18:00 BRT (YouTube só). Rascunho/publicar após reset do limite (24/12 05:00 BRT).
 - 2026-12-24 Longo 02 Salmo 23 explicado (YouTube): videos/Longo02_Salmo23_Explicado.mp4
 - 2026-12-26 Longo 03 Salmo 121 explicado (YouTube, 10/01 18:00 BRT): videos/Longo03_Salmo121_Explicado.mp4
+- 2026-12-26 Reel 37 Valor (Sl 139:14, Is 43:1, Ef 2:10) -> 27/12 12:15 BRT
+- 2026-12-26 Parte 22 Saulo (At 9:1-9) -> 27/12 20:00 BRT
+- 2026-12-26 Reel 38 Proteção (Sl 91:1-2, Sl 121:7, Pv 18:10) -> 28/12 12:15 BRT
