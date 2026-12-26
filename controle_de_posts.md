@@ -74,3 +74,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - Agendados 23/12: Reel 33 post 37691b7f-4cb7-493d-acf4-6c03b5498246 (25/12 12:15), Parte 21 post 5633db61-858b-4d9e-ba5a-e62eedbd9881 (25/12 20:00), Reel 36 post 36585d23-bad6-427c-b284-e661b709107b (26/12 12:15). YouTube+IG+TikTok. Limite free YouTube de hoje esgotado; reseta 24/12 05:00 BRT.
 - Longo 01 Salmo 91 explicado (16:9, 4:12) -> videos/Longo01_Salmo91_Explicado.mp4 — alvo 27/12 18:00 BRT (YouTube só). Rascunho/publicar após reset do limite (24/12 05:00 BRT).
 - 2026-12-24 Longo 02 Salmo 23 explicado (YouTube): videos/Longo02_Salmo23_Explicado.mp4
+- 2026-12-26 Longo 03 Salmo 121 explicado (YouTube, 10/01 18:00 BRT): videos/Longo03_Salmo121_Explicado.mp4
