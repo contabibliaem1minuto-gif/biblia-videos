@@ -78,3 +78,6 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - 2026-12-26 Reel 37 Valor (Sl 139:14, Is 43:1, Ef 2:10) -> 27/12 12:15 BRT
 - 2026-12-26 Parte 22 Saulo (At 9:1-9) -> 27/12 20:00 BRT
 - 2026-12-26 Reel 38 Proteção (Sl 91:1-2, Sl 121:7, Pv 18:10) -> 28/12 12:15 BRT
+- 2026-12-28 Reel 39 Ano Novo (Lm 3:22-23, Is 43:19, Fp 3:13) -> 30/12 12:15 BRT
+- 2026-12-28 Parte 23 Ananias (At 9:10-18) -> 29/12 20:00 BRT
+- 2026-12-28 Reel 40 Dúvida (Mc 9:24, Mt 17:20, Rm 10:17) -> 29/12 12:15 BRT
