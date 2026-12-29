@@ -81,3 +81,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - 2026-12-28 Reel 39 Ano Novo (Lm 3:22-23, Is 43:19, Fp 3:13) -> 30/12 12:15 BRT
 - 2026-12-28 Parte 23 Ananias (At 9:10-18) -> 29/12 20:00 BRT
 - 2026-12-28 Reel 40 Dúvida (Mc 9:24, Mt 17:20, Rm 10:17) -> 29/12 12:15 BRT
+- 2026-12-29 Parte 24 Saulo prega (At 9:19-22) visual anime -> 30/12 20:00 BRT
