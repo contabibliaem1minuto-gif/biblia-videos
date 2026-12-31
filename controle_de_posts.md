@@ -83,3 +83,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 - 2026-12-28 Reel 40 Dúvida (Mc 9:24, Mt 17:20, Rm 10:17) -> 29/12 12:15 BRT
 - 2026-12-29 Parte 24 Saulo prega (At 9:19-22) visual anime -> 30/12 20:00 BRT
 2026-12-31 Parte 25 Saulo e a cesta (At 9:23-26) cinema -> 31/12 20:00 BRT
+2026-12-31 Reel 41 coragem (Dt 31:6, Sl 27:1, 2Tm 1:7) -> 01/01 12:15 BRT
