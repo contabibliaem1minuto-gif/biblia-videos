@@ -86,3 +86,4 @@ Atualizado em 02/12/2026. Horários de Brasília (UTC-3).
 2026-12-31 Reel 41 coragem (Dt 31:6, Sl 27:1, 2Tm 1:7) -> 01/01 12:15 BRT
 2027-01-01 Parte 26 Saulo e Barnabe (At 9:26-30) cinema -> 01/01 20:00 BRT
 2027-01-01 Parte 27 Eneias em Lida (At 9:31-35) cinema -> 02/01 20:00 BRT
+2027-01-01 Salmo 27 explicado (long 16:9, 3:47) -> 06/01 18:00 BRT YouTube
